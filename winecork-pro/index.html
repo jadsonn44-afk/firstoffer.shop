@@ -3,1055 +3,216 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-    <meta name="description" content="Upgrade your daily routine with this premium product. Enjoy superior quality, lasting durability, and fast shipping. Order yours now for the best experience." />
-          <meta name="keywords" content="Upgrade your daily routine with this premium product. Enjoy superior quality, lasting durability, and fast shipping. Order yours now for the best experience." />
-          <meta name="robots" content="index, follow">
-          <meta http-equiv="Content-Language" content="en">
-    <script type="application/json" id="adsx_info">{"url":"https://firstoffer.shop/winecork-pro","affiliate_link":"https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/","platformTracking":"","platformSource":"smartadsv","type":"robusta_nutra","product_name":"WineCork Pro","language":"en","created_at":"2026-12-27T18:42:36.137Z","unique_id":"1798396956137_kq6pzgp9"}</script>
+    <meta name="description" content="Get your premium product today with fast shipping and guaranteed quality. Elevate your daily routine with this durable item and enjoy exclusive savings now.">
+    <meta name="robots" content="noindex, nofollow">
+    <script type="application/json" id="adsx_info">{"url":"https://firstoffer.shop/winecork-pro","affiliate_link":"https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/","platformTracking":"","platformSource":"smartadsv","type":"direct","product_name":"WineCork Pro","language":"en","created_at":"2026-12-27T19:13:33.996Z","unique_id":"1798398813996_4mg6nnsd"}</script>
     <title>WineCork Pro</title>
-    <style type="text/css">
-        :root {
-            --rn-primary: #10536a;
-            --rn-primary-dark: #0a3747;
-            --rn-primary-soft: #e4f0f4;
-            --rn-accent: #f9a825;
-            /* Botão no desenho do CTA da review (12/09/2026): dourado com texto escuro.
-               --rn-cta-ink é o tom legível do dourado sobre fundo claro (contorno). */
-            --rn-cta: #ffc107;
-            --rn-cta-light: #ffd54f;
-            --rn-cta-text: #1a1a1a;
-            --rn-cta-ink: #8a6100;
-            --rn-surface: #ffffff;
-            --rn-surface-alt: #f2f8fa;
-            --rn-text: #182226;
-            --rn-muted: #5a666c;
-        }
-        /* Montserrat nos títulos e no botão: sans pesada, padrão de página de vendas.
-           Poppins, geométrica, dava cara de app/SaaS (12/09/2026). */
-        h1,
-        h2,
-        h3,
-        .rn-bar h2,
-        .rn-cta {
-            font-family: "Montserrat", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-        }
-        h1,
-        h2,
-        h3 {
-            font-weight: 800;
-            letter-spacing: -0.01em;
-        }
-        * {
+    <style>
+        /* Presell Direta (14/10/2026): só o produto e o botão. Nome, 5 estrelas,
+           mockup, botão, selos e a tarja preta com o disclaimer. Como nas outras
+           presells, o link de afiliado fica no botão; a tarja também leva à
+           oferta (os itens dela são links, e o resto da faixa aciona o botão).
+           Tudo cabe em uma dobra: a referência (rextavo.com/horsewood) empurra o
+           botão para baixo da tela em notebook. Aqui a página tem a altura da
+           janela e só a imagem cresce ou encolhe para ocupar o que sobra. */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
             box-sizing: border-box;
         }
+
         body {
-            margin: 0;
-            /* Nunito Sans no corpo: humanista e quente (da família da Muli das páginas
-               de referência), boa de ler no celular. Inter lia como tela de sistema. A pilha
-               do sistema fica como fallback — e e ela que atende os idiomas fora
-               do alfabeto latino, quando o Google nao serve o subset. */
-            font-family: "Nunito Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-            color: var(--rn-text);
-            background: var(--rn-surface);
-            line-height: 1.55;
+            background: #ffffff;
+            color: #1f2933;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
             -webkit-font-smoothing: antialiased;
         }
-        .rn-section {
-            padding: 56px 20px;
+
+        /* A dobra: altura da janela (dvh desconta a barra do navegador no
+           celular), com piso para telas muito baixas não espremerem a imagem */
+        .dr-fold {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            height: 100dvh;
+            min-height: 520px;
         }
-        .rn-container {
-            max-width: 920px;
+
+        .dr-main {
+            flex: 1 1 auto;
+            min-height: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            /* min(): uma largura inline do editor (ex.: 200%) nunca passa da
+               tela; só max-width: 720px deixava a coluna maior que o celular */
+            max-width: min(720px, 100%);
             margin: 0 auto;
-        }
-        .rn-section h2 {
-            font-size: clamp(1.5rem, 3.4vw, 2.1rem);
-            line-height: 1.2;
-            margin: 0 0 18px;
-            color: var(--rn-primary-dark);
+            padding: clamp(14px, 3vh, 28px) 20px clamp(14px, 3vh, 28px);
             text-align: center;
         }
-        .rn-section p {
-            font-size: 1.05rem;
-            margin: 0 0 14px;
+
+        .dr-main h1 {
+            font-size: clamp(22px, 4.2vh, 36px);
+            font-weight: 700;
+            line-height: 1.25;
+            color: #2d3b6b;
         }
-        /* Ritmo: as seções alternam fundo pela ordem em que existem, então seção
-           opcional ausente não deixa duas iguais seguidas. */
-        section:nth-of-type(even) {
-            background: var(--rn-surface-alt);
+
+        .dr-stars {
+            display: inline-flex;
+            gap: 4px;
+            /* Respiro entre estrelas e imagem igual ao da imagem com o botão */
+            margin: clamp(8px, 1.6vh, 14px) 0 clamp(20px, 4.5vh, 44px);
         }
-        /* A solução é o pivô da página: cartão branco sobre a cor da marca. */
-        #rn-solution,
-        section#rn-solution:nth-of-type(even) {
-            background: var(--rn-primary);
+
+        .dr-stars svg {
+            width: clamp(26px, 5vh, 44px);
+            height: clamp(26px, 5vh, 44px);
         }
-        #rn-solution .rn-split {
-            background: var(--rn-surface);
-            border-radius: 5px;
-            padding: 32px;
+
+        /* A imagem ocupa o espaço que sobra na dobra, mantendo a proporção */
+        .dr-media {
+            position: relative;
+            flex: 1 1 0;
+            min-height: 120px;
+            width: 100%;
         }
-        #rn-guarantee,
-        section#rn-guarantee:nth-of-type(even) {
-            background: var(--rn-primary-soft);
-        }
-        /* Fundo próprio vence a alternância: sem isto, o fechamento em posição
-           par ficava claro com texto branco (11/09/2026, com a seção de selos). */
-        #rn-final,
-        section#rn-final:nth-of-type(even) {
-            background: var(--rn-primary-dark);
-        }
-        .rn-img {
-            display: block;
-            margin: 24px auto 0;
-            border-radius: 5px;
-        }
-        .rn-cta {
-            display: inline-block;
-            /* Quebra linha: com nowrap um rótulo longo empurrava a página além da
-               largura do celular (531px num viewport de 390, 10/09/2026). */
-            white-space: normal;
+
+        .dr-media img {
+            position: absolute;
+            inset: 0;
+            margin: auto;
+            width: auto;
+            height: auto;
             max-width: 100%;
-            text-align: center;
-            text-transform: uppercase;
-            /* cor base editável via background-color; o degradê vai por cima */
-            background-color: var(--rn-cta);
-            background-image: linear-gradient(135deg, transparent, var(--rn-cta-light));
-            color: var(--rn-cta-text);
-            text-decoration: none;
-            font-weight: 700;
-            font-size: clamp(0.98rem, 1.5vw, 1.08rem);
-            letter-spacing: 1px;
-            line-height: 1.35;
-            padding: 17px 44px;
-            border-radius: 50px;
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
-            position: relative;
-            overflow: hidden;
-            z-index: 1;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            max-height: 100%;
+            /* Com largura inline do editor (ex.: 63%) e a altura limitada pela
+               dobra, a imagem achataria; contain mantém a proporção */
+            object-fit: contain;
         }
-        /* brilho que atravessa o botão em loop, como na review */
-        .rn-cta::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: -200%;
-            width: 200%;
-            height: 100%;
-            background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.35), transparent);
-            animation: rn-shimmer 3.5s linear infinite;
-            z-index: -1;
-        }
-        .rn-cta:hover {
-            transform: translateY(-3px) scale(1.03);
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.34);
-        }
-        .rn-cta:hover::before {
-            animation-duration: 1.5s;
-        }
-        @keyframes rn-shimmer {
-            0% { left: -200%; }
-            50% { left: 100%; }
-            100% { left: -200%; }
-        }
-        @media (prefers-reduced-motion: reduce) {
-            .rn-cta::before { animation: none; }
-        }
-        .rn-cta-wrap {
-            text-align: center;
-            margin-top: 28px;
-        }
-        /* Barra de topo: nome do produto como marca + CTA. Sem ela a página
-           abria "no meio" e parecia documento, não site. */
-        .rn-topbar {
-            background: var(--rn-primary-dark);
-            padding: 12px 20px;
-        }
-        .rn-topbar__row {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 16px;
-        }
-        .rn-brand {
-            font-family: "Montserrat", sans-serif;
-            font-weight: 700;
-            font-size: 1.35rem;
-            color: #fff;
-            letter-spacing: 0.01em;
-        }
-        .rn-topbar__cta {
-            background-color: var(--rn-cta);
-            background-image: linear-gradient(135deg, transparent, var(--rn-cta-light));
-            color: var(--rn-cta-text);
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 0.92rem;
-            padding: 9px 18px;
-            border-radius: 999px;
-            white-space: nowrap;
-        }
-        /* Hero em cor cheia: é a dobra que decide se a página parece site. */
-        .rn-hero {
-            background: linear-gradient(135deg, var(--rn-primary-dark) 0%, var(--rn-primary) 100%);
-            color: #fff;
-            padding: 48px 20px 40px;
-            text-align: center;
-        }
-        .rn-hero h1 {
-            font-size: clamp(1.85rem, 4.2vw, 2.45rem);
-            line-height: 1.12;
-            margin: 0 0 14px;
-            color: #fff;
-        }
-        .rn-hero .rn-sub {
-            font-size: clamp(1.05rem, 2.2vw, 1.25rem);
-            color: rgba(255, 255, 255, 0.85);
-            margin: 0 auto 14px;
-            max-width: 720px;
-        }
-        /* Prova e garantia da hero: discretas, no rodapé da seção e lado a lado,
-           para não disputar a atenção com o CTA (11/09/2026). */
-        .rn-hero__facts {
-            list-style: none;
-            margin: 36px auto 0;
-            padding: 0;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 8px 32px;
-            color: rgba(255, 255, 255, 0.78);
-            font-size: 0.92rem;
-        }
-        .rn-hero__facts:empty {
-            display: none;
-        }
-        .rn-hero__facts li {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-        .rn-hero__facts li::before {
-            content: "";
-            flex: 0 0 16px;
-            height: 16px;
-            opacity: 0.8;
-            background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><circle cx='12' cy='12' r='10.5' fill='none' stroke='white' stroke-width='1.8'/><path d='M7.5 12.4l3 3 6-6.4' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>") center/contain no-repeat;
-        }
-        .rn-stories-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 18px;
-            margin-top: 8px;
-        }
-        /* Depoimento com foto grande: é onde o usuário põe a pessoa com o
-           produto, a prova social que a referência mostra em polaroid. */
-        .rn-story {
-            background: var(--rn-surface);
-            border: 1px solid var(--rn-primary-soft);
-            border-radius: 5px;
-            overflow: hidden;
-            padding-bottom: 20px;
-        }
-        .rn-story-photo {
+
+        .dr-cta {
+            flex: none;
             display: block;
-            width: 100%;
-            aspect-ratio: 4 / 3;
-            object-fit: cover;
-            margin-bottom: 16px;
-        }
-        .rn-story p {
-            font-style: italic;
-            margin: 0 20px 12px;
-        }
-        .rn-story-name {
-            display: block;
-            margin: 0 20px;
-            font-weight: 700;
-            color: var(--rn-primary-dark);
-        }
-        .rn-steps {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 18px;
-            counter-reset: rn-step;
-        }
-        .rn-step {
-            background: var(--rn-surface);
-            border-radius: 5px;
-            padding: 22px 22px 22px 64px;
-            position: relative;
-            border: 1px solid var(--rn-primary-soft);
-        }
-        .rn-step::before {
-            counter-increment: rn-step;
-            content: counter(rn-step);
-            position: absolute;
-            left: 18px;
-            top: 20px;
-            width: 32px;
-            height: 32px;
-            border-radius: 50%;
-            background: var(--rn-primary);
-            color: #fff;
-            font-weight: 700;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .rn-step h3 {
-            margin: 0 0 6px;
-            font-size: 1.1rem;
-            color: var(--rn-primary-dark);
-        }
-        .rn-step p {
-            margin: 0;
-            font-size: 0.98rem;
-        }
-        .rn-benefits-list {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 12px 24px;
-        }
-        .rn-benefits-list li {
-            position: relative;
-            padding-left: 34px;
-            font-size: 1.05rem;
-        }
-        .rn-benefits-list li::before {
-            content: "";
-            position: absolute;
-            left: 0;
-            top: 4px;
-            width: 22px;
-            height: 22px;
-            border-radius: 50%;
-            background: var(--rn-primary) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>") center/14px no-repeat;
-        }
-        /* Regra de largura: texto corrido em .rn-narrow (720px, ~70 caracteres por
-           linha) e grade de cards no container cheio (920px). Sem isto, seções de
-           parágrafo ficam com linhas de larguras diferentes ao longo da página. */
-        .rn-narrow {
-            max-width: 720px;
-        }
-        .rn-ingredients {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 22px 18px;
-        }
-        /* Foto redonda + nome em etiqueta: o cartão de ingrediente vira selo,
-           não caixa de texto. */
-        .rn-ingredient {
-            text-align: center;
-            padding: 0;
-        }
-        .rn-ingredient-img {
-            display: block;
-            aspect-ratio: 1 / 1;
-            height: auto;
-            border-radius: 50%;
-            object-fit: cover;
-            margin: 0 auto 14px;
-            border: 5px solid var(--rn-surface);
-            box-shadow: 0 6px 18px rgba(16, 83, 106, 0.16);
-        }
-        .rn-ingredient h3 {
-            display: inline-block;
-            background: var(--rn-primary);
-            color: #fff;
-            font-size: 0.98rem;
-            padding: 7px 16px;
-            border-radius: 5px;
-            margin: 0 0 8px;
-        }
-        .rn-ingredient p {
-            margin: 0;
-            font-size: 0.94rem;
-            color: var(--rn-muted);
-        }
-        .rn-guarantee-box {
-            background: var(--rn-surface);
-            border-radius: 5px;
-            padding: 32px 24px;
-            text-align: center;
-        }
-        .rn-guarantee-seal {
-            margin: 0 auto 12px;
-            display: block;
-        }
-        .rn-faq-item {
-            border-bottom: 1px solid var(--rn-primary-soft);
-            padding: 16px 0;
-        }
-        .rn-faq-item:last-child {
-            border-bottom: none;
-        }
-        .rn-faq-item h3 {
-            margin: 0 0 6px;
-            font-size: 1.05rem;
-            color: var(--rn-primary-dark);
-        }
-        .rn-faq-item p {
-            margin: 0;
-            font-size: 0.98rem;
-        }
-        .rn-final {
-            background: var(--rn-primary-dark);
-            color: #fff;
-            text-align: center;
-        }
-        .rn-final h2 {
-            color: #fff;
-        }
-        .rn-footer {
-            padding: 24px 20px 96px;
-            text-align: center;
-            color: var(--rn-muted);
-            font-size: 0.85rem;
-        }
-        .rn-disclaimer {
-            max-width: 760px;
-            margin: 0 auto 14px;
-            font-size: 0.8rem;
-            line-height: 1.5;
-        }
-        .rn-sticky {
-            display: none;
-        }
-        @media (max-width: 640px) {
-            .rn-brand { font-size: 1.1rem; }
-            .rn-split.rn-split--full .rn-ingredients { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 10px; }
-            .rn-topbar__cta { font-size: 0.82rem; padding: 8px 14px; }
-            .rn-section .rn-seals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-            .rn-section .rn-seal img { width: 96px; height: 96px; }
-            .rn-section {
-                padding: 40px 18px;
-            }
-            .rn-cta {
-                width: 100%;
-                text-align: center;
-            }
-            .rn-sticky {
-                display: block;
-                position: fixed;
-                left: 0;
-                right: 0;
-                bottom: 0;
-                padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
-                background: rgba(255, 255, 255, 0.96);
-                border-top: 1px solid var(--rn-primary-soft);
-                box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.08);
-                z-index: 50;
-                transform: translateY(110%);
-                transition: transform 0.25s ease;
-            }
-            /* Só depois que o botão da hero sai da tela: antes ele cobria a imagem
-               da hero e somava 3 botões iguais em uma tela e meia (Page, 11/09/2026). */
-            .rn-sticky.is-visible {
-                transform: none;
-            }
-            .rn-section .rn-split.rn-split--full .rn-stories-grid:has(> :nth-child(4):last-child) {
-                grid-template-columns: minmax(0, 1fr);
-            }
-            .rn-sticky .rn-cta {
-                padding: 14px 20px;
-                font-size: 1.05rem;
-                box-shadow: none;
-            }
-        }
-        .rn-bar {
-            background: var(--rn-primary);
-            padding: 20px;
-        }
-        .rn-bar h2 {
-            color: #fff;
-            margin: 0;
-            text-align: center;
-            font-size: clamp(1.35rem, 3.1vw, 2rem);
-            line-height: 1.2;
-        }
-        .rn-bar + .rn-section {
-            padding-top: 40px;
-        }
-        .rn-hero__grid {
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-            align-items: center;
-            gap: 48px;
-            padding: 24px 0 8px;
-        }
-        .rn-hero__img {
-            width: 100%;
-            max-width: 460px;
-            height: auto;
-            display: block;
-            margin: 0 auto;
-        }
-        .rn-signals {
-            list-style: none;
-            padding: 0;
-            margin: 0 0 18px;
-            display: grid;
-            gap: 12px;
-        }
-        .rn-signals li {
-            position: relative;
-            padding-left: 34px;
-            font-size: 1.05rem;
-        }
-        .rn-signals li::before {
-            content: "";
-            position: absolute;
-            left: 0;
-            top: 3px;
-            width: 22px;
-            height: 22px;
-            border-radius: 50%;
-            background: var(--rn-primary) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>") center/14px no-repeat;
-        }
-        .rn-who__intro {
+            /* Mais largo que a imagem e a faixa de selos, como na referência */
+            width: 560px;
+            max-width: 100%;
+            margin-top: clamp(20px, 4.5vh, 44px);
+            padding: clamp(10px, 1.8vh, 16px) 24px;
+            border-radius: 14px;
+            background: #1f5fa8;
+            color: #ffffff;
+            font-size: clamp(18px, 3.2vh, 28px);
             font-weight: 600;
+            line-height: 1.3;
+            text-decoration: none;
         }
-        .rn-who__not {
-            font-size: 0.92rem;
-            color: var(--rn-muted);
-            border-left: 3px solid var(--rn-accent);
-            padding-left: 14px;
-            margin-top: 20px;
+
+        .dr-seals {
+            flex: none;
+            margin-top: clamp(10px, 2.2vh, 22px);
         }
-        .rn-contrasts {
-            display: grid;
-            gap: 12px;
-            margin-top: 22px;
+
+        /* Faixa única com os 5 selos, já em preto e branco e com fundo
+           transparente: a altura acompanha a dobra e a largura nunca passa
+           da coluna */
+        .dr-seals img {
+            display: block;
+            width: auto;
+            height: clamp(44px, 8vh, 76px);
+            max-width: 100%;
+            object-fit: contain;
         }
-        .rn-contrast {
-            display: grid;
-            grid-template-columns: 1fr auto 1fr;
-            align-items: center;
-            gap: 14px;
-            background: var(--rn-surface);
-            border: 1px solid var(--rn-primary-soft);
-            border-radius: 5px;
-            padding: 14px 18px;
-        }
-        .rn-contrast__from {
-            color: var(--rn-muted);
-            text-decoration: line-through;
-            font-size: 0.98rem;
-        }
-        .rn-contrast__arrow {
-            color: var(--rn-primary);
-            font-weight: 700;
-        }
-        .rn-contrast__to {
-            color: var(--rn-primary-dark);
-            font-weight: 600;
-            font-size: 0.98rem;
-        }
-        @media (max-width: 860px) {
-            .rn-hero__grid {
-                grid-template-columns: minmax(0, 1fr);
-                gap: 28px;
-            }
-            .rn-hero__text { order: 1; }
-            .rn-hero__media { order: 2; }
-            .rn-contrast {
-                grid-template-columns: 1fr;
-                gap: 6px;
-            }
-            .rn-contrast__arrow { display: none; }
-        }
-        .rn-expert__quote {
-            margin: 0 0 18px;
-            padding: 0 0 0 20px;
-            border-left: 4px solid var(--rn-primary);
-            font-size: 1.12rem;
-            font-style: italic;
+
+        /* Tarja preta no pé da dobra; o texto quebra em linhas numa coluna
+           estreita e centralizada */
+        .dr-footer {
+            flex: none;
+            cursor: pointer;
+            padding: 12px 20px 14px;
+            background: #000000;
+            color: #ffffff;
+            font-size: 10px;
             line-height: 1.6;
+            text-align: center;
         }
-        .rn-expert__name {
-            margin: 0;
+
+        .dr-footer-inner {
+            max-width: 640px;
+            margin: 0 auto;
+            overflow-wrap: anywhere;
+        }
+
+        .dr-footer p + p {
+            margin-top: 6px;
+        }
+
+        .dr-footer-links,
+        .dr-footer-copy {
             font-weight: 700;
-            font-size: 1.08rem;
-            color: var(--rn-primary-dark);
         }
-        .rn-expert__credential {
-            margin: 2px 0 0;
-            font-size: 0.95rem;
-            color: var(--rn-muted);
+
+        .dr-footer-links {
+            font-size: 11px;
         }
-        /* Apresentação antes da citação: quem é a pessoa e o que ela fez (criou o
-           produto). Depois dela vinha a citação solta, e o leitor não sabia de quem
-           era a fala nem por que ouvi-la (12/09/2026). */
-        .rn-section .rn-expert__role {
-            margin: 0 0 18px;
-            font-size: 1.08rem;
+
+        .dr-footer a {
+            color: inherit;
+            text-decoration: none;
         }
-        /* Toda seção: texto numa coluna, imagem na outra, CTA ocupando as duas.
-           O lado da imagem alterna pela ordem das <section> presentes
-           (nth-of-type), então seção opcional que some não quebra o zigue-zague.
-           Sem imagem (o usuário apagou no editor) o texto ocupa a largura toda. */
-        .rn-split {
-            max-width: 1040px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-            gap: 28px 48px;
-            align-items: center;
+
+        .dr-footer .usage-policies-separator {
+            margin: 0 6px;
         }
-        .rn-split__media img {
-            display: block;
-            width: 100%;
-            height: auto;
-            border-radius: 5px;
-        }
-        section:nth-of-type(even) .rn-split__media {
-            order: -1;
-        }
-        .rn-split__cta {
-            grid-column: 1 / -1;
-            margin-top: 4px;
-        }
-        .rn-split:not(:has(.rn-split__media img)) {
-            grid-template-columns: minmax(0, 1fr);
-            max-width: 720px;
-        }
-        .rn-split:not(:has(.rn-split__media img)) .rn-split__media {
-            display: none;
-        }
-        /* Grades de cards viram coluna única dentro da metade da largura. */
-        .rn-split .rn-steps,
-        .rn-split .rn-benefits-list,
-        .rn-split .rn-ingredients,
-        .rn-split .rn-stories-grid {
-            grid-template-columns: minmax(0, 1fr);
-        }
-        .rn-split__text > h2 {
-            text-align: left;
-        }
-        .rn-final .rn-split__text > h2 {
-            color: #fff;
-            margin: 0;
-        }
-        .rn-guarantee-box {
-            max-width: 1040px;
-        }
-        /* Seções de cards (ingredientes, depoimentos) usam a largura toda: a
-           imagem de cada uma está dentro dos cards, não numa coluna ao lado. */
-        .rn-split.rn-split--full,
-        .rn-split.rn-split--full:not(:has(.rn-split__media img)) {
-            grid-template-columns: minmax(0, 1fr);
-            max-width: 1040px;
-        }
-        .rn-split.rn-split--full .rn-ingredients {
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-        }
-        .rn-split.rn-split--full .rn-stories-grid {
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-        }
-        .rn-split.rn-split--full .rn-stories-grid:has(> :nth-child(4):last-child) {
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            max-width: 780px;
-            margin: 0 auto;
-        }
-        /* Moldura fixa: a imagem preenche e fica centralizada — horizontal perde
-           as laterais, vertical perde topo e base. Nunca achata. Como a moldura
-           é aspect-ratio, ela acompanha a largura: diminuir pelo editor continua
-           funcionando. Hero, especialista e garantia são quadrados; as demais
-           seções, 4:3. No especialista o corte sobe, para não cortar a cabeça. */
-        .rn-hero__img,
-        .rn-split__media img {
-            object-fit: cover;
-            object-position: center;
-        }
-        .rn-hero__img {
-            aspect-ratio: 1 / 1;
-            border-radius: 5px;
-        }
-        .rn-split__media img {
-            aspect-ratio: 4 / 3;
-        }
-        #rn-expert .rn-split__media img,
-        #rn-guarantee .rn-split__media img {
-            aspect-ratio: 1 / 1;
-        }
-        #rn-expert .rn-split__media img {
-            object-position: center 20%;
-        }
-        /* Bônus: cards com capa em pé (e-book) e o número no canto. */
-        .rn-section .rn-bonuses__intro {
-            text-align: center;
-            max-width: 720px;
-            margin: 0 auto 22px;
-        }
-        .rn-bonuses {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 18px;
-        }
-        .rn-bonus {
-            position: relative;
-            background: var(--rn-surface);
-            border: 1px solid var(--rn-primary-soft);
-            border-radius: 5px;
-            overflow: hidden;
-            padding-bottom: 16px;
-        }
-        .rn-bonus > div {
-            padding: 0 16px;
-        }
-        .rn-bonus-img {
-            display: block;
-            aspect-ratio: 3 / 4;
-            object-fit: cover;
-            object-position: center;
-        }
-        .rn-bonus-num {
-            position: absolute;
-            top: 12px;
-            left: 12px;
-            width: 34px;
-            height: 34px;
-            border-radius: 50%;
-            background: var(--rn-accent);
-            color: var(--rn-text);
-            font-weight: 800;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .rn-bonus h3 {
-            margin: 14px 0 6px;
-            font-size: 1.05rem;
-            color: var(--rn-primary-dark);
-        }
-        .rn-bonus p {
-            margin: 0;
-            font-size: 0.95rem;
-            color: var(--rn-muted);
-        }
-        /* No celular o card deita: capa pequena ao lado do texto, senão cada
-           capa ocupava a tela inteira. */
-        @media (max-width: 640px) {
-            .rn-bonus {
-                display: grid;
-                grid-template-columns: 104px minmax(0, 1fr);
-                gap: 14px;
-                align-items: center;
-                padding: 12px;
-            }
-            .rn-bonus > div {
-                padding: 0;
-            }
-            .rn-bonus-img {
-                border-radius: 10px;
-            }
-            .rn-bonus h3 {
-                margin-top: 0;
-            }
-            .rn-bonus-num {
-                top: 4px;
-                left: 4px;
-                width: 28px;
-                height: 28px;
-                font-size: 0.9rem;
-            }
-        }
-        /* Dois pesos de CTA (avaliação do Page, 11/09/2026): botão cheio só nos 5
-           momentos de decisão (hero, solução, histórias, garantia, fechamento); nos
-           demais, contorno. 17 botões iguais ensinavam o olho a ignorar todos. */
-        .rn-cta.rn-cta--ghost {
-            background: transparent;
-            color: var(--rn-cta-ink);
-            border: 2px solid var(--rn-cta);
-            box-shadow: none;
-            font-size: clamp(0.9rem, 1.4vw, 1rem);
-            padding: 12px 30px;
-        }
-        .rn-cta.rn-cta--ghost::before {
-            content: none;
-        }
-        .rn-cta.rn-cta--ghost:hover {
-            background-color: var(--rn-cta);
-            background-image: linear-gradient(135deg, transparent, var(--rn-cta-light));
-            color: var(--rn-cta-text);
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
-        }
-        /* Faixa colorida só nas 4 aberturas de capítulo; nas outras seções o título
-           fica dentro da seção, alinhado ao texto, com um traço de destaque. */
-        .rn-bar__eyebrow {
-            display: block;
-            text-align: center;
-            color: rgba(255, 255, 255, 0.75);
-            font-size: 0.8rem;
-            font-weight: 700;
-            letter-spacing: 0.14em;
-            text-transform: uppercase;
-            margin-bottom: 6px;
-        }
-        .rn-section__head {
-            max-width: 1040px;
-            margin: 0 auto 28px;
-        }
-        .rn-section .rn-section__head h2 {
-            text-align: left;
-            margin: 0;
-            font-size: clamp(1.5rem, 3vw, 2.05rem);
-            color: var(--rn-primary-dark);
-        }
-        .rn-section .rn-section__head h2::before {
-            content: "";
-            display: block;
-            width: 48px;
-            height: 4px;
-            border-radius: 2px;
-            background: var(--rn-cta);
-            margin-bottom: 14px;
-        }
-        #rn-solution .rn-section .rn-section__head h2,
-        #rn-solution .rn-section__head h2 {
-            color: #fff;
-        }
-        .rn-split__text .rn-steps {
-            margin-top: 18px;
-        }
-        /* Selos fixos (decisão do Victor, 11/09/2026): os 4 sempre, numa seção
-           própria antes do FAQ — fora da hero. */
-        .rn-seals {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 24px 18px;
-            max-width: 820px;
-            margin: 0 auto;
-        }
-        .rn-seal {
-            text-align: center;
-        }
-        .rn-seal img {
-            display: block;
-            width: 120px;
-            height: 120px;
-            margin: 0 auto 12px;
-            border-radius: 50%;
-            object-fit: cover;
-        }
-        .rn-section .rn-seal h3 {
-            margin: 0;
-            font-size: 0.98rem;
-            color: var(--rn-primary-dark);
-        }
-        @media (max-width: 860px) {
-            .rn-split {
-                grid-template-columns: minmax(0, 1fr);
-                gap: 24px;
-            }
-            section:nth-of-type(even) .rn-split__media {
-                order: 0;
-            }
-            .rn-split__media img {
-                max-width: 520px;
-                margin: 0 auto;
-            }
-            .rn-split__text > h2 {
-                text-align: center;
-            }
-        }
-        
     </style>
+
+    
+
 </head>
 <body>
-    <a id="goToPage" aria-label="go to your page" href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" data-mxhref="1"></a>
+    <div class="dr-fold">
+        <main class="dr-main">
+            <h1>WineCork Pro&reg;</h1>
 
-    <div class="rn-topbar">
-        <div class="rn-container rn-topbar__row">
-            <span class="rn-brand">WineCork Pro</span>
-            <a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" class="rn-topbar__cta" data-mxhref="1">Effortless wine service</a>
-        </div>
-    </div>
-
-    <header class="rn-hero">
-        <div class="rn-container rn-hero__grid">
-            <div class="rn-hero__media"><img class="rn-hero__img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNjAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjYwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSI2MDAiIHJ4PSI4IiBmaWxsPSIjZTRmMGY0Ii8+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMzMwIiByPSIyMTAiIGZpbGw9IiNmYWZkZmUiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMjAgMTUwKSI+PHJlY3QgeD0iNjAuOTAwMDAwMDAwMDAwMDA2IiB5PSIwIiB3aWR0aD0iNDYuMiIgaGVpZ2h0PSIzNS43IiByeD0iNi4zMDAwMDAwMDAwMDAwMDEiIGZpbGw9IiMxMDUzNmEiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSI1Mi41IiB5PSIzMS41IiB3aWR0aD0iNjMiIGhlaWdodD0iMTguOTAwMDAwMDAwMDAwMDAyIiByeD0iNC4yIiBmaWxsPSIjMTgyMjI2IiBvcGFjaXR5PSIwLjg1Ii8+PHJlY3QgeD0iNDIiIHk9IjIyOC45IiB3aWR0aD0iODQiIGhlaWdodD0iOC40IiByeD0iNC4yIiBmaWxsPSIjOWFhOGFlIiBvcGFjaXR5PSIwLjUiLz48cmVjdCB4PSI1NC42IiB5PSIyNDUuNzAwMDAwMDAwMDAwMDIiIHdpZHRoPSI1OC44MDAwMDAwMDAwMDAwMDQiIGhlaWdodD0iOC40IiByeD0iNC4yIiBmaWxsPSIjOWFhOGFlIiBvcGFjaXR5PSIwLjM1Ii8+PHJlY3QgeD0iMjEiIHk9IjQ4LjMwMDAwMDAwMDAwMDAwNCIgd2lkdGg9IjEyNiIgaGVpZ2h0PSIyMjQuNzAwMDAwMDAwMDAwMDIiIHJ4PSIyMy4xIiBmaWxsPSIjZmFmZGZlIiBzdHJva2U9IiMxODIyMjYiIHN0cm9rZS1vcGFjaXR5PSIwLjEyIiBzdHJva2Utd2lkdGg9IjMuMTUwMDAwMDAwMDAwMDAwNCIvPjxyZWN0IHg9IjIxIiB5PSIxMDAuODAwMDAwMDAwMDAwMDEiIHdpZHRoPSIxMjYiIGhlaWdodD0iMTE1LjUiIGZpbGw9IiMzZDhmYWIiLz48Y2lyY2xlIGN4PSI4NCIgY3k9IjE1OC41NSIgcj0iMzEuNSIgZmlsbD0iI2ZhZmRmZSIvPjxwYXRoIGQ9Ik02OS4zIDE2MC42NSBsOS40NTAwMDAwMDAwMDAwMDEgOS40NTAwMDAwMDAwMDAwMDEgbDIxIC0yMy4xIiBmaWxsPSJub25lIiBzdHJva2U9IiMxMDUzNmEiIHN0cm9rZS13aWR0aD0iNi4zMDAwMDAwMDAwMDAwMDEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvZz48ZWxsaXBzZSBjeD0iMzAwIiBjeT0iNTYwIiByeD0iMTcwIiByeT0iMTYiIGZpbGw9IiMxODIyMjYiIG9wYWNpdHk9IjAuMDgiLz48L3N2Zz4=" alt="WineCork Pro" width="600" height="600" style="width:100%;max-width:100%;height:auto"></div>
-            <div class="rn-hero__text">
-                <h1>One-click opening for every bottle: the effortless way to serve your favorite wine</h1>
-                <p class="rn-sub">Experience a seamless, elegant way to remove corks without manual strain, ensuring every glass is poured perfectly for your guests.</p>
-                <div class="rn-cta-wrap">
-                    <a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" class="rn-cta" data-mxhref="1">Effortless wine service</a>
-                </div>
+            <div class="dr-stars" role="img" aria-label="Rated 5 out of 5 stars">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f5c518" d="M12 2.5l2.94 6.26 6.81.75-5.08 4.63 1.41 6.73L12 17.4l-6.08 3.47 1.41-6.73-5.08-4.63 6.81-.75z"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f5c518" d="M12 2.5l2.94 6.26 6.81.75-5.08 4.63 1.41 6.73L12 17.4l-6.08 3.47 1.41-6.73-5.08-4.63 6.81-.75z"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f5c518" d="M12 2.5l2.94 6.26 6.81.75-5.08 4.63 1.41 6.73L12 17.4l-6.08 3.47 1.41-6.73-5.08-4.63 6.81-.75z"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f5c518" d="M12 2.5l2.94 6.26 6.81.75-5.08 4.63 1.41 6.73L12 17.4l-6.08 3.47 1.41-6.73-5.08-4.63 6.81-.75z"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f5c518" d="M12 2.5l2.94 6.26 6.81.75-5.08 4.63 1.41 6.73L12 17.4l-6.08 3.47 1.41-6.73-5.08-4.63 6.81-.75z"/></svg>
             </div>
-        </div>
-        <ul class="rn-container rn-hero__facts"><li>2000+ satisfied customers</li><li>30-day money-back guarantee for your peace of mind</li></ul>
-    </header>
 
-
-    <div class="rn-bar"><h2>Is the <strong>WineCork Pro</strong> the missing piece for your home?</h2></div>
-    <section class="rn-section" id="rn-who">
-        <div class="rn-split">
-            <div class="rn-split__text">
-                <p class="rn-who__intro">This device is perfect for anyone who values ease and elegance when hosting or relaxing with a glass of wine.</p>
-                <ul class="rn-signals"><li>You frequently struggle to open wine bottles manually.</li><li>You feel unnecessary fatigue in your hands when using traditional openers.</li><li>You have experienced the frustration of a cork breaking inside the bottle.</li><li>You feel self-conscious when it takes too long to open a bottle for guests.</li></ul>
-                
+            <div class="dr-media">
+                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjQwIDQwIDMxMCAzMzYiIHdpZHRoPSI0NjUiIGhlaWdodD0iNTA0Ij4KICA8ZGVmcz4KICAgIAogICAgPGxpbmVhckdyYWRpZW50IGlkPSJib2R5LWJhY2siIHgxPSIwIiB4Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzA1MDUwNSIvPgogICAgICA8c3RvcCBvZmZzZXQ9Ii4yMiIgc3RvcC1jb2xvcj0iIzI2MjYyNiIvPgogICAgICA8c3RvcCBvZmZzZXQ9Ii41NSIgc3RvcC1jb2xvcj0iIzE0MTQxNCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMjAyMDIiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImNhcC1iYWNrIiB4MT0iMCIgeDI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwYTBhMGEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIuMyIgc3RvcC1jb2xvcj0iIzNhM2EzYSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwNTA1MDUiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAKICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYm9keS1mcm9udCIgeDE9IjAiIHgyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMDUwNTA1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iLjIyIiBzdG9wLWNvbG9yPSIjMzMzMzMzIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iLjU1IiBzdG9wLWNvbG9yPSIjMTQxNDE0Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAyMDIwMiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iY2FwLWZyb250IiB4MT0iMCIgeDI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwYTBhMGEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIuMyIgc3RvcC1jb2xvcj0iIzNhM2EzYSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwNTA1MDUiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8cmFkaWFsR3JhZGllbnQgaWQ9InNoYWRvdyI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzAwMCIgc3RvcC1vcGFjaXR5PSIuMzUiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDAwIiBzdG9wLW9wYWNpdHk9IjAiLz4KICAgIDwvcmFkaWFsR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxlbGxpcHNlIGN4PSIyMDAiIGN5PSIzNTIiIHJ4PSIxNzAiIHJ5PSIxOCIgZmlsbD0idXJsKCNzaGFkb3cpIi8+CiAgCiAgPGc+CiAgICA8cmVjdCB4PSI3NCIgeT0iNDYiIHdpZHRoPSIxMjYiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSJ1cmwoI2NhcC1iYWNrKSIvPgogICAgPHJlY3QgeD0iODIiIHk9IjUwIiB3aWR0aD0iMyIgaGVpZ2h0PSI0NiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjM1Ii8+PHJlY3QgeD0iOTIuNCIgeT0iNTAiIHdpZHRoPSIzIiBoZWlnaHQ9IjQ2IiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMzUiLz48cmVjdCB4PSIxMDIuOCIgeT0iNTAiIHdpZHRoPSIzIiBoZWlnaHQ9IjQ2IiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMzUiLz48cmVjdCB4PSIxMTMuMiIgeT0iNTAiIHdpZHRoPSIzIiBoZWlnaHQ9IjQ2IiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMzUiLz48cmVjdCB4PSIxMjMuNiIgeT0iNTAiIHdpZHRoPSIzIiBoZWlnaHQ9IjQ2IiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMzUiLz48cmVjdCB4PSIxMzQiIHk9IjUwIiB3aWR0aD0iMyIgaGVpZ2h0PSI0NiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjM1Ii8+PHJlY3QgeD0iMTQ0LjQiIHk9IjUwIiB3aWR0aD0iMyIgaGVpZ2h0PSI0NiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjM1Ii8+PHJlY3QgeD0iMTU0LjgiIHk9IjUwIiB3aWR0aD0iMyIgaGVpZ2h0PSI0NiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjM1Ii8+PHJlY3QgeD0iMTY1LjIiIHk9IjUwIiB3aWR0aD0iMyIgaGVpZ2h0PSI0NiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjM1Ii8+PHJlY3QgeD0iMTc1LjYwMDAwMDAwMDAwMDAyIiB5PSI1MCIgd2lkdGg9IjMiIGhlaWdodD0iNDYiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4zNSIvPjxyZWN0IHg9IjE4NiIgeT0iNTAiIHdpZHRoPSIzIiBoZWlnaHQ9IjQ2IiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMzUiLz4KICAgIDxyZWN0IHg9Ijg2IiB5PSI5NiIgd2lkdGg9IjEwMiIgaGVpZ2h0PSIxNiIgZmlsbD0iIzBiMGIwYiIvPgogICAgPHJlY3QgeD0iNTIiIHk9IjEwOCIgd2lkdGg9IjE3MCIgaGVpZ2h0PSIyMzIiIHJ4PSIzNiIgZmlsbD0idXJsKCNib2R5LWJhY2spIi8+CiAgICA8cmVjdCB4PSI1OCIgeT0iMTY2IiB3aWR0aD0iMTU4IiBoZWlnaHQ9IjEyOCIgZmlsbD0iIzJlMmUyZSIvPgogICAgPHBhdGggZD0iTTU4IDI5NCBMMTIyIDE2NiBMMTY0IDE2NiBMMTAwIDI5NCBaIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMDciLz4KICAgIDxwYXRoIGQ9Ik0xNDggMjk0IEwyMTIgMTY2IEwyMTYgMTY2IEwyMTYgMjA2IEwxNzIgMjk0IFoiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4wNSIvPgogICAgPHJlY3QgeD0iNzgiIHk9IjE5NiIgd2lkdGg9IjExOCIgaGVpZ2h0PSIyMCIgcng9IjMiIGZpbGw9IiNlY2VjZWMiLz4KICAgIDxyZWN0IHg9Ijk2IiB5PSIyMjYiIHdpZHRoPSI4MiIgaGVpZ2h0PSI3IiByeD0iMyIgZmlsbD0iI2JkYmRiZCIvPgogICAgPHJlY3QgeD0iNzgiIHk9IjI2OCIgd2lkdGg9IjQ0IiBoZWlnaHQ9IjYiIHJ4PSIzIiBmaWxsPSIjOWU5ZTllIi8+CiAgICA8cmVjdCB4PSIxNjAiIHk9IjI2OCIgd2lkdGg9IjM2IiBoZWlnaHQ9IjYiIHJ4PSIzIiBmaWxsPSIjOWU5ZTllIi8+CiAgICA8cmVjdCB4PSI2OCIgeT0iMTIwIiB3aWR0aD0iMTIiIGhlaWdodD0iMjA2IiByeD0iNiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE0Ii8+CiAgPC9nPgogIAogIDxnPgogICAgPHJlY3QgeD0iMTgyIiB5PSI2MiIgd2lkdGg9IjEyNiIgaGVpZ2h0PSI1NCIgcng9IjgiIGZpbGw9InVybCgjY2FwLWZyb250KSIvPgogICAgPHJlY3QgeD0iMTkwIiB5PSI2NiIgd2lkdGg9IjMiIGhlaWdodD0iNDYiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4zNSIvPjxyZWN0IHg9IjIwMC40IiB5PSI2NiIgd2lkdGg9IjMiIGhlaWdodD0iNDYiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4zNSIvPjxyZWN0IHg9IjIxMC44IiB5PSI2NiIgd2lkdGg9IjMiIGhlaWdodD0iNDYiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4zNSIvPjxyZWN0IHg9IjIyMS4yIiB5PSI2NiIgd2lkdGg9IjMiIGhlaWdodD0iNDYiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4zNSIvPjxyZWN0IHg9IjIzMS42IiB5PSI2NiIgd2lkdGg9IjMiIGhlaWdodD0iNDYiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4zNSIvPjxyZWN0IHg9IjI0MiIgeT0iNjYiIHdpZHRoPSIzIiBoZWlnaHQ9IjQ2IiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMzUiLz48cmVjdCB4PSIyNTIuNCIgeT0iNjYiIHdpZHRoPSIzIiBoZWlnaHQ9IjQ2IiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMzUiLz48cmVjdCB4PSIyNjIuOCIgeT0iNjYiIHdpZHRoPSIzIiBoZWlnaHQ9IjQ2IiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMzUiLz48cmVjdCB4PSIyNzMuMiIgeT0iNjYiIHdpZHRoPSIzIiBoZWlnaHQ9IjQ2IiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMzUiLz48cmVjdCB4PSIyODMuNiIgeT0iNjYiIHdpZHRoPSIzIiBoZWlnaHQ9IjQ2IiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMzUiLz48cmVjdCB4PSIyOTQiIHk9IjY2IiB3aWR0aD0iMyIgaGVpZ2h0PSI0NiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjM1Ii8+CiAgICA8cmVjdCB4PSIxOTQiIHk9IjExMiIgd2lkdGg9IjEwMiIgaGVpZ2h0PSIxNiIgZmlsbD0iIzBiMGIwYiIvPgogICAgPHJlY3QgeD0iMTYwIiB5PSIxMjQiIHdpZHRoPSIxNzAiIGhlaWdodD0iMjMyIiByeD0iMzYiIGZpbGw9InVybCgjYm9keS1mcm9udCkiLz4KICAgIDxyZWN0IHg9IjE2NiIgeT0iMTgyIiB3aWR0aD0iMTU4IiBoZWlnaHQ9IjEyOCIgZmlsbD0iIzM4MzgzOCIvPgogICAgPHBhdGggZD0iTTE2NiAzMTAgTDIzMCAxODIgTDI3MiAxODIgTDIwOCAzMTAgWiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjA3Ii8+CiAgICA8cGF0aCBkPSJNMjU2IDMxMCBMMzIwIDE4MiBMMzI0IDE4MiBMMzI0IDIyMiBMMjgwIDMxMCBaIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMDUiLz4KICAgIDxyZWN0IHg9IjE4NiIgeT0iMjEyIiB3aWR0aD0iMTE4IiBoZWlnaHQ9IjIwIiByeD0iMyIgZmlsbD0iI2VjZWNlYyIvPgogICAgPHJlY3QgeD0iMjA0IiB5PSIyNDIiIHdpZHRoPSI4MiIgaGVpZ2h0PSI3IiByeD0iMyIgZmlsbD0iI2JkYmRiZCIvPgogICAgPHJlY3QgeD0iMTg2IiB5PSIyODQiIHdpZHRoPSI0NCIgaGVpZ2h0PSI2IiByeD0iMyIgZmlsbD0iIzllOWU5ZSIvPgogICAgPHJlY3QgeD0iMjY4IiB5PSIyODQiIHdpZHRoPSIzNiIgaGVpZ2h0PSI2IiByeD0iMyIgZmlsbD0iIzllOWU5ZSIvPgogICAgPHJlY3QgeD0iMTc2IiB5PSIxMzYiIHdpZHRoPSIxMiIgaGVpZ2h0PSIyMDYiIHJ4PSI2IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTQiLz4KICA8L2c+Cjwvc3ZnPg==" id="image" class="dr-image" alt="WineCork Pro" width="465" height="504">
             </div>
-            <div class="rn-split__media"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIHJ4PSI4IiBmaWxsPSIjZTRmMGY0Ii8+PGNpcmNsZSBjeD0iNTkwIiBjeT0iMTcwIiByPSI2NCIgZmlsbD0iI2Y5YTgyNSIgb3BhY2l0eT0iMC45Ii8+PHBhdGggZD0iTTAgNDcwIEwyMzAgMjUwIEw0MDAgNDEwIEw1MjAgMzAwIEw4MDAgNTIwIFY2MDAgSDAgWiIgZmlsbD0iIzNkOGZhYiIgb3BhY2l0eT0iMC43NSIvPjxwYXRoIGQ9Ik0wIDU0MCBDMjAwIDQ0MCAzNjAgNTYwIDU2MCA0ODAgQzY4MCA0MzAgNzQwIDQ3MCA4MDAgNDUwIFY2MDAgSDAgWiIgZmlsbD0iIzEwNTM2YSIvPjwvc3ZnPg==" alt="WineCork Pro" width="800" height="600" loading="lazy" style="width:100%;max-width:100%;height:auto"></div>
-            
-            <div class="rn-split__cta rn-cta-wrap"><a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" class="rn-cta rn-cta--ghost" data-mxhref="1">Smoother evenings at home</a></div>
-            
-        </div>
-    </section>
 
-    <section class="rn-section" id="rn-problem">
-        <div class="rn-section__head"><h2>Do you struggle with stubborn corks that ruin the moment?</h2></div>
-        <div class="rn-split">
-            <div class="rn-split__text">
-                <p><strong>You know that feeling of frustration</strong> when you are ready to enjoy a glass of wine, but the cork refuses to budge. Whether you are struggling with a traditional manual opener or dealing with the physical fatigue in your hands, the simple act of opening a bottle can quickly become a chore. <strong>It is exhausting</strong> to wrestle with tools that require constant force. If you continue relying on outdated methods, you risk the embarrassment of broken corks crumbling into your wine, turning a relaxing evening into a tedious cleanup task.</p>
+            <a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" id="goToPage" class="dr-cta" data-mxhref="1">Click here now to access</a>
+
+            <div class="dr-seals">
+                <img src="data:image/webp;base64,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" alt="GMP Certified, FDA Registered Facility, 100% Natural, Made in USA, GMO Free" width="740" height="125">
             </div>
-            <div class="rn-split__media"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIHJ4PSI4IiBmaWxsPSIjZTRmMGY0Ii8+PGNpcmNsZSBjeD0iNTkwIiBjeT0iMTcwIiByPSI2NCIgZmlsbD0iI2Y5YTgyNSIgb3BhY2l0eT0iMC45Ii8+PHBhdGggZD0iTTAgNDcwIEwyMzAgMjUwIEw0MDAgNDEwIEw1MjAgMzAwIEw4MDAgNTIwIFY2MDAgSDAgWiIgZmlsbD0iIzNkOGZhYiIgb3BhY2l0eT0iMC43NSIvPjxwYXRoIGQ9Ik0wIDU0MCBDMjAwIDQ0MCAzNjAgNTYwIDU2MCA0ODAgQzY4MCA0MzAgNzQwIDQ3MCA4MDAgNDUwIFY2MDAgSDAgWiIgZmlsbD0iIzEwNTM2YSIvPjwvc3ZnPg==" alt="WineCork Pro" width="800" height="600" loading="lazy" style="width:100%;max-width:100%;height:auto"></div>
-            
-            <div class="rn-split__cta rn-cta-wrap"><a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" class="rn-cta rn-cta--ghost" data-mxhref="1">Perfectly opened bottles</a></div>
-            
-        </div>
-    </section>
+        </main>
 
-    
-    <div class="rn-bar"><span class="rn-bar__eyebrow">The discovery</span><h2>Why manual effort is the enemy of a smooth wine experience</h2></div>
-    <section class="rn-section" id="rn-discovery">
-        <div class="rn-split">
-            <div class="rn-split__text">
-                <p><strong>The secret lies in removing the human error</strong> inherent in traditional, manual corkscrews. Most people believe that opening a bottle requires technique or physical strength, but the truth is that uneven pressure is what causes corks to crumble and hands to tire.</p><p>Instead of relying on manual tools that force you to twist and pull, the <strong>WineCork Pro</strong> uses a steady, motorized extraction. This approach ensures the cork is pulled vertically and smoothly, bypassing the common pitfalls that lead to broken corks or spilled wine.</p>
-                <div class="rn-contrasts"><div class="rn-contrast"><span class="rn-contrast__from">Struggling with manual force and uneven twisting</span><span class="rn-contrast__arrow">&rarr;</span><span class="rn-contrast__to">Applies precise, consistent motorized pressure for a perfect extraction</span></div><div class="rn-contrast"><span class="rn-contrast__from">Dealing with crumbling corks and messy residue</span><span class="rn-contrast__arrow">&rarr;</span><span class="rn-contrast__to">Removes the cork entirely intact in one smooth motion</span></div><div class="rn-contrast"><span class="rn-contrast__from">Using multiple tools to open one bottle</span><span class="rn-contrast__arrow">&rarr;</span><span class="rn-contrast__to">Integrates everything you need into one ergonomic device</span></div></div>
+        <footer class="dr-footer" id="dr-footer">
+            <div class="dr-footer-inner">
+                <p class="dr-footer-links"><a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" data-mxhref="1">Privacy Policy</a> | <a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" data-mxhref="1">Terms &amp; Conditions</a> | <a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" data-mxhref="1">Refunds</a> | <a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" data-mxhref="1">Resale Policy</a> | <a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" data-mxhref="1">Contact Us</a></p>
+                <p class="dr-footer-disclaimer">Affiliate disclosure: this page is an independent advertisement and is not the official website of the product or brand. If you buy through links here, I may earn a commission. This does not change the final price you pay. <a href="https://firstoffer.shop/privacy_policy.html" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;">Privacy Policy</a><span class="usage-policies-separator">•</span><a href="https://firstoffer.shop/terms_of_use.html" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;">Terms of Use</a></p>
+                <p class="dr-footer-copy"><a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" data-mxhref="1">&copy; WineCork Pro Research. All Rights Reserved.</a></p>
             </div>
-            <div class="rn-split__media"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIHJ4PSI4IiBmaWxsPSIjZTRmMGY0Ii8+PGNpcmNsZSBjeD0iNTkwIiBjeT0iMTcwIiByPSI2NCIgZmlsbD0iI2Y5YTgyNSIgb3BhY2l0eT0iMC45Ii8+PHBhdGggZD0iTTAgNDcwIEwyMzAgMjUwIEw0MDAgNDEwIEw1MjAgMzAwIEw4MDAgNTIwIFY2MDAgSDAgWiIgZmlsbD0iIzNkOGZhYiIgb3BhY2l0eT0iMC43NSIvPjxwYXRoIGQ9Ik0wIDU0MCBDMjAwIDQ0MCAzNjAgNTYwIDU2MCA0ODAgQzY4MCA0MzAgNzQwIDQ3MCA4MDAgNDUwIFY2MDAgSDAgWiIgZmlsbD0iIzEwNTM2YSIvPjwvc3ZnPg==" alt="WineCork Pro" width="800" height="600" loading="lazy" style="width:100%;max-width:100%;height:auto"></div>
-            
-            <div class="rn-split__cta rn-cta-wrap"><a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" class="rn-cta rn-cta--ghost" data-mxhref="1">Simple wine enjoyment</a></div>
-            
-        </div>
-    </section>
-    
-
-    <section class="rn-section" id="rn-solution">
-        <div class="rn-section__head"><h2>A smarter, more graceful approach to opening your wine bottles</h2></div>
-        <div class="rn-split">
-            <div class="rn-split__text">
-                <p>The <strong>WineCork Pro</strong> is a sleek, motorized device designed to remove wine corks automatically with just the touch of a button. It serves as your all-in-one solution, combining a built-in foil cutter with a powerful extraction mechanism to simplify every step of the process.</p><p>This device acts by applying precise, consistent pressure to the cork, lifting it cleanly from the bottle without the need for twisting or pulling. By automating the mechanical effort, it prevents the common issues of snapping or crumbling, ensuring your wine remains pristine and ready to serve.</p>
-                <div class="rn-steps"><div class="rn-step"><h3>Remove the foil</h3><p>Use the integrated foil cutter to cleanly remove the protective seal from the top of your wine bottle in one smooth motion.</p></div><div class="rn-step"><h3>Position and press</h3><p>Place the <strong>WineCork Pro</strong> firmly over the bottleneck and press the extraction button to initiate the motorized removal process.</p></div><div class="rn-step"><h3>Enjoy your wine</h3><p>Watch through the transparent chamber as the cork is lifted out effortlessly, leaving your bottle open and ready to pour.</p></div></div>
-            </div>
-            <div class="rn-split__media"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIHJ4PSI4IiBmaWxsPSIjZmFmZGZlIi8+PGNpcmNsZSBjeD0iNDAwIiBjeT0iMzYwIiByPSIyNTAiIGZpbGw9IiNlNGYwZjQiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMzAgMjAwKSI+PHJlY3QgeD0iNDkuMyIgeT0iMCIgd2lkdGg9IjM3LjQiIGhlaWdodD0iMjguOSIgcng9IjUuMSIgZmlsbD0iIzEwNTM2YSIgb3BhY2l0eT0iMSIvPjxyZWN0IHg9IjQyLjUiIHk9IjI1LjUiIHdpZHRoPSI1MSIgaGVpZ2h0PSIxNS4yOTk5OTk5OTk5OTk5OTkiIHJ4PSIzLjQiIGZpbGw9IiMxODIyMjYiIG9wYWNpdHk9IjAuODUiLz48cmVjdCB4PSIzNCIgeT0iMTg1LjI5OTk5OTk5OTk5OTk4IiB3aWR0aD0iNjgiIGhlaWdodD0iNi44IiByeD0iMy40IiBmaWxsPSIjOWFhOGFlIiBvcGFjaXR5PSIwLjUiLz48cmVjdCB4PSI0NC4xOTk5OTk5OTk5OTk5OTYiIHk9IjE5OC45IiB3aWR0aD0iNDcuNiIgaGVpZ2h0PSI2LjgiIHJ4PSIzLjQiIGZpbGw9IiM5YWE4YWUiIG9wYWNpdHk9IjAuMzUiLz48cmVjdCB4PSIxNyIgeT0iMzkuMSIgd2lkdGg9IjEwMiIgaGVpZ2h0PSIxODEuOSIgcng9IjE4LjciIGZpbGw9IiNmYWZkZmUiIHN0cm9rZT0iIzE4MjIyNiIgc3Ryb2tlLW9wYWNpdHk9IjAuMTIiIHN0cm9rZS13aWR0aD0iMi41NSIvPjxyZWN0IHg9IjE3IiB5PSI4MS42IiB3aWR0aD0iMTAyIiBoZWlnaHQ9IjkzLjUiIGZpbGw9IiMzZDhmYWIiLz48Y2lyY2xlIGN4PSI2OCIgY3k9IjEyOC4zNSIgcj0iMjUuNSIgZmlsbD0iI2ZhZmRmZSIvPjxwYXRoIGQ9Ik01Ni4xIDEzMC4wNDk5OTk5OTk5OTk5OCBsNy42NDk5OTk5OTk5OTk5OTk1IDcuNjQ5OTk5OTk5OTk5OTk5NSBsMTcgLTE4LjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEwNTM2YSIgc3Ryb2tlLXdpZHRoPSI1LjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMjAgMTQwKSI+PHJlY3QgeD0iNjAuOTAwMDAwMDAwMDAwMDA2IiB5PSIwIiB3aWR0aD0iNDYuMiIgaGVpZ2h0PSIzNS43IiByeD0iNi4zMDAwMDAwMDAwMDAwMDEiIGZpbGw9IiMxMDUzNmEiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSI1Mi41IiB5PSIzMS41IiB3aWR0aD0iNjMiIGhlaWdodD0iMTguOTAwMDAwMDAwMDAwMDAyIiByeD0iNC4yIiBmaWxsPSIjMTgyMjI2IiBvcGFjaXR5PSIwLjg1Ii8+PHJlY3QgeD0iNDIiIHk9IjIyOC45IiB3aWR0aD0iODQiIGhlaWdodD0iOC40IiByeD0iNC4yIiBmaWxsPSIjOWFhOGFlIiBvcGFjaXR5PSIwLjUiLz48cmVjdCB4PSI1NC42IiB5PSIyNDUuNzAwMDAwMDAwMDAwMDIiIHdpZHRoPSI1OC44MDAwMDAwMDAwMDAwMDQiIGhlaWdodD0iOC40IiByeD0iNC4yIiBmaWxsPSIjOWFhOGFlIiBvcGFjaXR5PSIwLjM1Ii8+PHJlY3QgeD0iMjEiIHk9IjQ4LjMwMDAwMDAwMDAwMDAwNCIgd2lkdGg9IjEyNiIgaGVpZ2h0PSIyMjQuNzAwMDAwMDAwMDAwMDIiIHJ4PSIyMy4xIiBmaWxsPSIjZmFmZGZlIiBzdHJva2U9IiMxODIyMjYiIHN0cm9rZS1vcGFjaXR5PSIwLjEyIiBzdHJva2Utd2lkdGg9IjMuMTUwMDAwMDAwMDAwMDAwNCIvPjxyZWN0IHg9IjIxIiB5PSIxMDAuODAwMDAwMDAwMDAwMDEiIHdpZHRoPSIxMjYiIGhlaWdodD0iMTE1LjUiIGZpbGw9IiMzZDhmYWIiLz48Y2lyY2xlIGN4PSI4NCIgY3k9IjE1OC41NSIgcj0iMzEuNSIgZmlsbD0iI2ZhZmRmZSIvPjxwYXRoIGQ9Ik02OS4zIDE2MC42NSBsOS40NTAwMDAwMDAwMDAwMDEgOS40NTAwMDAwMDAwMDAwMDEgbDIxIC0yMy4xIiBmaWxsPSJub25lIiBzdHJva2U9IiMxMDUzNmEiIHN0cm9rZS13aWR0aD0iNi4zMDAwMDAwMDAwMDAwMDEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MzAgMjAwKSI+PHJlY3QgeD0iNDkuMyIgeT0iMCIgd2lkdGg9IjM3LjQiIGhlaWdodD0iMjguOSIgcng9IjUuMSIgZmlsbD0iIzEwNTM2YSIgb3BhY2l0eT0iMSIvPjxyZWN0IHg9IjQyLjUiIHk9IjI1LjUiIHdpZHRoPSI1MSIgaGVpZ2h0PSIxNS4yOTk5OTk5OTk5OTk5OTkiIHJ4PSIzLjQiIGZpbGw9IiMxODIyMjYiIG9wYWNpdHk9IjAuODUiLz48cmVjdCB4PSIzNCIgeT0iMTg1LjI5OTk5OTk5OTk5OTk4IiB3aWR0aD0iNjgiIGhlaWdodD0iNi44IiByeD0iMy40IiBmaWxsPSIjOWFhOGFlIiBvcGFjaXR5PSIwLjUiLz48cmVjdCB4PSI0NC4xOTk5OTk5OTk5OTk5OTYiIHk9IjE5OC45IiB3aWR0aD0iNDcuNiIgaGVpZ2h0PSI2LjgiIHJ4PSIzLjQiIGZpbGw9IiM5YWE4YWUiIG9wYWNpdHk9IjAuMzUiLz48cmVjdCB4PSIxNyIgeT0iMzkuMSIgd2lkdGg9IjEwMiIgaGVpZ2h0PSIxODEuOSIgcng9IjE4LjciIGZpbGw9IiNmYWZkZmUiIHN0cm9rZT0iIzE4MjIyNiIgc3Ryb2tlLW9wYWNpdHk9IjAuMTIiIHN0cm9rZS13aWR0aD0iMi41NSIvPjxyZWN0IHg9IjE3IiB5PSI4MS42IiB3aWR0aD0iMTAyIiBoZWlnaHQ9IjkzLjUiIGZpbGw9IiMzZDhmYWIiLz48Y2lyY2xlIGN4PSI2OCIgY3k9IjEyOC4zNSIgcj0iMjUuNSIgZmlsbD0iI2ZhZmRmZSIvPjxwYXRoIGQ9Ik01Ni4xIDEzMC4wNDk5OTk5OTk5OTk5OCBsNy42NDk5OTk5OTk5OTk5OTk1IDcuNjQ5OTk5OTk5OTk5OTk5NSBsMTcgLTE4LjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEwNTM2YSIgc3Ryb2tlLXdpZHRoPSI1LjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvZz48ZWxsaXBzZSBjeD0iNDAwIiBjeT0iNTYwIiByeD0iMjYwIiByeT0iMTgiIGZpbGw9IiMxODIyMjYiIG9wYWNpdHk9IjAuMDgiLz48Y2lyY2xlIGN4PSI2NDAiIGN5PSIxMjAiIHI9IjQ2IiBmaWxsPSIjZjlhODI1Ii8+PHBhdGggZD0iTTYyMCAxMjIgbDE0IDE0IGwyOCAtMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZhZmRmZSIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt="WineCork Pro" width="800" height="600" loading="lazy" style="width:100%;max-width:100%;height:auto"></div>
-            
-            <div class="rn-split__cta rn-cta-wrap"><a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" class="rn-cta" data-mxhref="1">Elegant serving experience</a></div>
-            
-        </div>
-    </section>
-
-    
-
-    
-    <section class="rn-section" id="rn-ingredients">
-        <div class="rn-section__head"><h2>Designed for precision and ease of use</h2></div>
-        <div class="rn-split rn-split--full">
-            <div class="rn-split__text">
-                <div class="rn-ingredients"><div class="rn-ingredient"><img class="rn-ingredient-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNlNGYwZjQiLz48Y2lyY2xlIGN4PSIyMDAiIGN5PSIyMTUiIHI9IjEyMCIgZmlsbD0iI2ZhZmRmZSIvPjxyZWN0IHg9IjEzMCIgeT0iMTUwIiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEzMCIgcng9IjE4IiBmaWxsPSIjM2Q4ZmFiIi8+PHBhdGggZD0iTTE2NSAyMTUgbDI1IDI1IGw0OCAtNTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZhZmRmZSIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMjg1IiBjeT0iMTIwIiByPSIzMCIgZmlsbD0iI2Y5YTgyNSIgb3BhY2l0eT0iMC45Ii8+PC9zdmc+" alt="One-click operation" width="400" height="400" loading="lazy" style="width:150px;max-width:100%;height:auto"><div><h3>One-click operation</h3><p>Allows for effortless and rapid bottle opening without any manual labor.</p></div></div><div class="rn-ingredient"><img class="rn-ingredient-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNlNGYwZjQiLz48Y2lyY2xlIGN4PSIyMDAiIGN5PSIyMTUiIHI9IjEyMCIgZmlsbD0iI2ZhZmRmZSIvPjxyZWN0IHg9IjEzMCIgeT0iMTUwIiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEzMCIgcng9IjE4IiBmaWxsPSIjM2Q4ZmFiIi8+PHBhdGggZD0iTTE2NSAyMTUgbDI1IDI1IGw0OCAtNTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZhZmRmZSIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMjg1IiBjeT0iMTIwIiByPSIzMCIgZmlsbD0iI2Y5YTgyNSIgb3BhY2l0eT0iMC45Ii8+PC9zdmc+" alt="Transparent chamber" width="400" height="400" loading="lazy" style="width:150px;max-width:100%;height:auto"><div><h3>Transparent chamber</h3><p>Provides a clear view so you can monitor the extraction process in real-time.</p></div></div><div class="rn-ingredient"><img class="rn-ingredient-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNlNGYwZjQiLz48Y2lyY2xlIGN4PSIyMDAiIGN5PSIyMTUiIHI9IjEyMCIgZmlsbD0iI2ZhZmRmZSIvPjxyZWN0IHg9IjEzMCIgeT0iMTUwIiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEzMCIgcng9IjE4IiBmaWxsPSIjM2Q4ZmFiIi8+PHBhdGggZD0iTTE2NSAyMTUgbDI1IDI1IGw0OCAtNTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZhZmRmZSIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMjg1IiBjeT0iMTIwIiByPSIzMCIgZmlsbD0iI2Y5YTgyNSIgb3BhY2l0eT0iMC45Ii8+PC9zdmc+" alt="Ergonomic design" width="400" height="400" loading="lazy" style="width:150px;max-width:100%;height:auto"><div><h3>Ergonomic design</h3><p>Engineered to fit comfortably in your hand, reducing strain during use.</p></div></div><div class="rn-ingredient"><img class="rn-ingredient-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+PHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNlNGYwZjQiLz48Y2lyY2xlIGN4PSIyMDAiIGN5PSIyMTUiIHI9IjEyMCIgZmlsbD0iI2ZhZmRmZSIvPjxyZWN0IHg9IjEzMCIgeT0iMTUwIiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEzMCIgcng9IjE4IiBmaWxsPSIjM2Q4ZmFiIi8+PHBhdGggZD0iTTE2NSAyMTUgbDI1IDI1IGw0OCAtNTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZhZmRmZSIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMjg1IiBjeT0iMTIwIiByPSIzMCIgZmlsbD0iI2Y5YTgyNSIgb3BhY2l0eT0iMC45Ii8+PC9zdmc+" alt="Integrated foil cutter" width="400" height="400" loading="lazy" style="width:150px;max-width:100%;height:auto"><div><h3>Integrated foil cutter</h3><p>Provides a complete, all-in-one solution for every bottle of wine.</p></div></div></div>
-            </div>
-            
-            <div class="rn-split__cta rn-cta-wrap"><a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" class="rn-cta rn-cta--ghost" data-mxhref="1">Convenient wine preparation</a></div>
-            
-        </div>
-    </section>
-    
-
-    
-
-    <section class="rn-section" id="rn-benefits">
-        <div class="rn-section__head"><h2>Why wine lovers are upgrading their home serving experience</h2></div>
-        <div class="rn-split">
-            <div class="rn-split__text">
-                <ul class="rn-benefits-list"><li>Open any wine bottle with a single click</li><li>Eliminate physical strain on your hands</li><li>Keep your wine free from broken cork pieces</li><li>Enjoy a sophisticated, ergonomic design</li><li>Compatible with all standard wine bottles</li><li>Integrated foil cutter for total convenience</li></ul>
-            </div>
-            <div class="rn-split__media"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIHJ4PSI4IiBmaWxsPSIjZTRmMGY0Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAxNTApIj48Y2lyY2xlIGN4PSI2NDAiIGN5PSIxMTAiIHI9IjYwIiBmaWxsPSIjZjlhODI1IiBvcGFjaXR5PSIwLjkiLz48cGF0aCBkPSJNMCAzNjAgQzE1MCAzMDAgMjUwIDQyMCA0MDAgMzQwIEM1NTAgMjYwIDY1MCAzODAgODAwIDMyMCBWNDUwIEgwIFoiIGZpbGw9IiMzZDhmYWIiIG9wYWNpdHk9IjAuOCIvPjxwYXRoIGQ9Ik0wIDQwMCBDMTgwIDM0MCAzMDAgNDQwIDQ4MCAzODAgQzYyMCAzMzAgNzAwIDQwMCA4MDAgMzcwIFY0NTAgSDAgWiIgZmlsbD0iIzEwNTM2YSIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjE4MCIgcj0iMzQiIGZpbGw9IiNmYWZkZmUiLz48cGF0aCBkPSJNMzAwIDIyNiB2OTAgTTMwMCAyNTAgbC00MCA0MCBNMzAwIDI1MCBsNDAgNDAgTTMwMCAzMTYgbC0zMCA2MCBNMzAwIDMxNiBsMzAgNjAiIHN0cm9rZT0iI2ZhZmRmZSIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTEyMCAyNTAgYzAgLTMwIDQwIC0zMCA0MCAwIGMwIDMwIC00MCA1MCAtNDAgNTAgYzAgMCAtNDAgLTIwIC00MCAtNTAgYzAgLTMwIDQwIC0zMCA0MCAwIiBmaWxsPSIjZmFmZGZlIiBvcGFjaXR5PSIwLjkiLz48L2c+PC9zdmc+" alt="WineCork Pro" width="800" height="600" loading="lazy" style="width:100%;max-width:100%;height:auto"></div>
-            
-            <div class="rn-split__cta rn-cta-wrap"><a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" class="rn-cta rn-cta--ghost" data-mxhref="1">Easier wine nights</a></div>
-            
-        </div>
-    </section>
-
-    
-
-    
-    <section class="rn-section" id="rn-guarantee">
-        <div class="rn-split rn-guarantee-box">
-            <div class="rn-split__text">
-                <h2>30-day money-back guarantee</h2>
-                <p><strong>We want you to feel confident</strong> in your purchase. If you are not satisfied for any reason, you can request a refund within 30 days. <strong>Your satisfaction is our priority</strong> and we are here to ensure you have the best experience possible.</p>
-            </div>
-            <div class="rn-split__media"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNjAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjYwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSI2MDAiIHJ4PSI4IiBmaWxsPSIjZmFmZGZlIi8+PGcgdHJhbnNmb3JtPSJzY2FsZSgyKSI+PGNpcmNsZSBjeD0iMTUwIiBjeT0iMTUwIiByPSIxMTAiIGZpbGw9IiNlNGYwZjQiLz48Y2lyY2xlIGN4PSIxNTAiIGN5PSIxNTAiIHI9Ijg4IiBmaWxsPSIjZmFmZGZlIiBzdHJva2U9IiMxMDUzNmEiIHN0cm9rZS13aWR0aD0iOCIvPjxwYXRoIGQ9Ik0xNTAgOTAgbDUwIDIwIHY0MCBjMCA0MCAtMzAgNjAgLTUwIDcwIGMtMjAgLTEwIC01MCAtMzAgLTUwIC03MCB2LTQwIHoiIGZpbGw9IiMxMDUzNmEiLz48cGF0aCBkPSJNMTI4IDE1MiBsMTQgMTQgbDMyIC0zNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmFmZGZlIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L2c+PC9zdmc+" alt="WineCork Pro" width="600" height="600" loading="lazy" style="width:100%;max-width:100%;height:auto"></div>
-            
-            <div class="rn-split__cta rn-cta-wrap"><a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" class="rn-cta" data-mxhref="1">Stress-free wine opening</a></div>
-            
-        </div>
-    </section>
-    
-
-    <!-- Selos de saúde só em suplemento (Robusta IA multinicho, 12/09/2026): o replacer
-         liga show_seals pelo nicho que vem do backend. -->
-    
-
-    
-    <div class="rn-bar"><h2>Common questions about your new wine opener</h2></div>
-    <section class="rn-section" id="rn-faq">
-        <div class="rn-split">
-            <div class="rn-split__text">
-                <div class="rn-faq"><div class="rn-faq-item"><h3>Is it easy to use for everyone?</h3><p>Yes, the one-click operation is designed to be simple and accessible for all users, regardless of hand strength.</p></div><div class="rn-faq-item"><h3>Does it work on different bottle types?</h3><p>The device is designed to be compatible with all standard wine bottle sizes.</p></div><div class="rn-faq-item"><h3>Does it require batteries?</h3><p>Yes, the <strong>WineCork Pro</strong> operates using standard batteries to power the motorized extraction system.</p></div><div class="rn-faq-item"><h3>Does it come with a foil cutter?</h3><p>Yes, it includes a built-in foil cutter for a convenient, all-in-one opening experience.</p></div><div class="rn-faq-item"><h3>How soon will I notice the difference?</h3><p>You will notice the convenience and ease of use from the very first bottle you open.</p></div><div class="rn-faq-item"><h3>What if it does not meet my expectations?</h3><p>We offer a 30-day money-back guarantee to ensure you are completely satisfied with your purchase.</p></div></div>
-            </div>
-            
-            <div class="rn-split__cta rn-cta-wrap"><a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" class="rn-cta rn-cta--ghost" data-mxhref="1">Better wine enjoyment</a></div>
-            
-        </div>
-    </section>
-    
-
-    <section class="rn-section rn-final" id="rn-final">
-        <div class="rn-split">
-            <div class="rn-split__text">
-                <h2>Elevate your wine experience with effortless, one-click bottle opening</h2>
-            </div>
-            <div class="rn-split__media"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNjAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIHJ4PSI4IiBmaWxsPSIjZmFmZGZlIi8+PGNpcmNsZSBjeD0iNDAwIiBjeT0iMzYwIiByPSIyNTAiIGZpbGw9IiNlNGYwZjQiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMzAgMjAwKSI+PHJlY3QgeD0iNDkuMyIgeT0iMCIgd2lkdGg9IjM3LjQiIGhlaWdodD0iMjguOSIgcng9IjUuMSIgZmlsbD0iIzEwNTM2YSIgb3BhY2l0eT0iMSIvPjxyZWN0IHg9IjQyLjUiIHk9IjI1LjUiIHdpZHRoPSI1MSIgaGVpZ2h0PSIxNS4yOTk5OTk5OTk5OTk5OTkiIHJ4PSIzLjQiIGZpbGw9IiMxODIyMjYiIG9wYWNpdHk9IjAuODUiLz48cmVjdCB4PSIzNCIgeT0iMTg1LjI5OTk5OTk5OTk5OTk4IiB3aWR0aD0iNjgiIGhlaWdodD0iNi44IiByeD0iMy40IiBmaWxsPSIjOWFhOGFlIiBvcGFjaXR5PSIwLjUiLz48cmVjdCB4PSI0NC4xOTk5OTk5OTk5OTk5OTYiIHk9IjE5OC45IiB3aWR0aD0iNDcuNiIgaGVpZ2h0PSI2LjgiIHJ4PSIzLjQiIGZpbGw9IiM5YWE4YWUiIG9wYWNpdHk9IjAuMzUiLz48cmVjdCB4PSIxNyIgeT0iMzkuMSIgd2lkdGg9IjEwMiIgaGVpZ2h0PSIxODEuOSIgcng9IjE4LjciIGZpbGw9IiNmYWZkZmUiIHN0cm9rZT0iIzE4MjIyNiIgc3Ryb2tlLW9wYWNpdHk9IjAuMTIiIHN0cm9rZS13aWR0aD0iMi41NSIvPjxyZWN0IHg9IjE3IiB5PSI4MS42IiB3aWR0aD0iMTAyIiBoZWlnaHQ9IjkzLjUiIGZpbGw9IiMzZDhmYWIiLz48Y2lyY2xlIGN4PSI2OCIgY3k9IjEyOC4zNSIgcj0iMjUuNSIgZmlsbD0iI2ZhZmRmZSIvPjxwYXRoIGQ9Ik01Ni4xIDEzMC4wNDk5OTk5OTk5OTk5OCBsNy42NDk5OTk5OTk5OTk5OTk1IDcuNjQ5OTk5OTk5OTk5OTk5NSBsMTcgLTE4LjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEwNTM2YSIgc3Ryb2tlLXdpZHRoPSI1LjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMjAgMTQwKSI+PHJlY3QgeD0iNjAuOTAwMDAwMDAwMDAwMDA2IiB5PSIwIiB3aWR0aD0iNDYuMiIgaGVpZ2h0PSIzNS43IiByeD0iNi4zMDAwMDAwMDAwMDAwMDEiIGZpbGw9IiMxMDUzNmEiIG9wYWNpdHk9IjEiLz48cmVjdCB4PSI1Mi41IiB5PSIzMS41IiB3aWR0aD0iNjMiIGhlaWdodD0iMTguOTAwMDAwMDAwMDAwMDAyIiByeD0iNC4yIiBmaWxsPSIjMTgyMjI2IiBvcGFjaXR5PSIwLjg1Ii8+PHJlY3QgeD0iNDIiIHk9IjIyOC45IiB3aWR0aD0iODQiIGhlaWdodD0iOC40IiByeD0iNC4yIiBmaWxsPSIjOWFhOGFlIiBvcGFjaXR5PSIwLjUiLz48cmVjdCB4PSI1NC42IiB5PSIyNDUuNzAwMDAwMDAwMDAwMDIiIHdpZHRoPSI1OC44MDAwMDAwMDAwMDAwMDQiIGhlaWdodD0iOC40IiByeD0iNC4yIiBmaWxsPSIjOWFhOGFlIiBvcGFjaXR5PSIwLjM1Ii8+PHJlY3QgeD0iMjEiIHk9IjQ4LjMwMDAwMDAwMDAwMDAwNCIgd2lkdGg9IjEyNiIgaGVpZ2h0PSIyMjQuNzAwMDAwMDAwMDAwMDIiIHJ4PSIyMy4xIiBmaWxsPSIjZmFmZGZlIiBzdHJva2U9IiMxODIyMjYiIHN0cm9rZS1vcGFjaXR5PSIwLjEyIiBzdHJva2Utd2lkdGg9IjMuMTUwMDAwMDAwMDAwMDAwNCIvPjxyZWN0IHg9IjIxIiB5PSIxMDAuODAwMDAwMDAwMDAwMDEiIHdpZHRoPSIxMjYiIGhlaWdodD0iMTE1LjUiIGZpbGw9IiMzZDhmYWIiLz48Y2lyY2xlIGN4PSI4NCIgY3k9IjE1OC41NSIgcj0iMzEuNSIgZmlsbD0iI2ZhZmRmZSIvPjxwYXRoIGQ9Ik02OS4zIDE2MC42NSBsOS40NTAwMDAwMDAwMDAwMDEgOS40NTAwMDAwMDAwMDAwMDEgbDIxIC0yMy4xIiBmaWxsPSJub25lIiBzdHJva2U9IiMxMDUzNmEiIHN0cm9rZS13aWR0aD0iNi4zMDAwMDAwMDAwMDAwMDEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MzAgMjAwKSI+PHJlY3QgeD0iNDkuMyIgeT0iMCIgd2lkdGg9IjM3LjQiIGhlaWdodD0iMjguOSIgcng9IjUuMSIgZmlsbD0iIzEwNTM2YSIgb3BhY2l0eT0iMSIvPjxyZWN0IHg9IjQyLjUiIHk9IjI1LjUiIHdpZHRoPSI1MSIgaGVpZ2h0PSIxNS4yOTk5OTk5OTk5OTk5OTkiIHJ4PSIzLjQiIGZpbGw9IiMxODIyMjYiIG9wYWNpdHk9IjAuODUiLz48cmVjdCB4PSIzNCIgeT0iMTg1LjI5OTk5OTk5OTk5OTk4IiB3aWR0aD0iNjgiIGhlaWdodD0iNi44IiByeD0iMy40IiBmaWxsPSIjOWFhOGFlIiBvcGFjaXR5PSIwLjUiLz48cmVjdCB4PSI0NC4xOTk5OTk5OTk5OTk5OTYiIHk9IjE5OC45IiB3aWR0aD0iNDcuNiIgaGVpZ2h0PSI2LjgiIHJ4PSIzLjQiIGZpbGw9IiM5YWE4YWUiIG9wYWNpdHk9IjAuMzUiLz48cmVjdCB4PSIxNyIgeT0iMzkuMSIgd2lkdGg9IjEwMiIgaGVpZ2h0PSIxODEuOSIgcng9IjE4LjciIGZpbGw9IiNmYWZkZmUiIHN0cm9rZT0iIzE4MjIyNiIgc3Ryb2tlLW9wYWNpdHk9IjAuMTIiIHN0cm9rZS13aWR0aD0iMi41NSIvPjxyZWN0IHg9IjE3IiB5PSI4MS42IiB3aWR0aD0iMTAyIiBoZWlnaHQ9IjkzLjUiIGZpbGw9IiMzZDhmYWIiLz48Y2lyY2xlIGN4PSI2OCIgY3k9IjEyOC4zNSIgcj0iMjUuNSIgZmlsbD0iI2ZhZmRmZSIvPjxwYXRoIGQ9Ik01Ni4xIDEzMC4wNDk5OTk5OTk5OTk5OCBsNy42NDk5OTk5OTk5OTk5OTk1IDcuNjQ5OTk5OTk5OTk5OTk5NSBsMTcgLTE4LjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEwNTM2YSIgc3Ryb2tlLXdpZHRoPSI1LjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvZz48ZWxsaXBzZSBjeD0iNDAwIiBjeT0iNTYwIiByeD0iMjYwIiByeT0iMTgiIGZpbGw9IiMxODIyMjYiIG9wYWNpdHk9IjAuMDgiLz48Y2lyY2xlIGN4PSI2NDAiIGN5PSIxMjAiIHI9IjQ2IiBmaWxsPSIjZjlhODI1Ii8+PHBhdGggZD0iTTYyMCAxMjIgbDE0IDE0IGwyOCAtMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZhZmRmZSIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt="WineCork Pro" width="800" height="600" loading="lazy" style="width:100%;max-width:100%;height:auto"></div>
-            
-            <div class="rn-split__cta rn-cta-wrap"><a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" class="rn-cta" data-mxhref="1">Effortless wine service</a></div>
-            
-        </div>
-    </section>
-
-    <footer class="rn-footer">
-        <p class="rn-disclaimer">Disclaimer: this site contains affiliate links and may earn a commission on purchases made through them. The information here is for informational purposes only. Results may vary from person to person, and there is no guarantee of earnings or specific results.</p>
-        <p>&copy; 2026 WineCork Pro</p>
-        <div class="disclaimer">Affiliate disclosure: this page is an independent advertisement and is not the official website of the product or brand. If you buy through links here, I may earn a commission. This does not change the final price you pay. <a href="https://firstoffer.shop/privacy_policy.html" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;">Privacy Policy</a><span class="usage-policies-separator">•</span><a href="https://firstoffer.shop/terms_of_use.html" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:none;">Terms of Use</a></div>
-    </footer>
-
-    <div class="rn-sticky">
-        <a href="https://www.firewolftrack.com/2TM8CHSQ/25PN7CWS/" class="rn-cta" data-mxhref="1">Effortless wine service</a>
+        </footer>
     </div>
 
     <script>
-      (function () {
-        var bar = document.querySelector('.rn-sticky');
-        var heroCta = document.querySelector('.rn-hero .rn-cta');
-        if (!bar) return;
-        if (!heroCta || !('IntersectionObserver' in window)) { bar.classList.add('is-visible'); return; }
-        new IntersectionObserver(function (entries) { var e = entries[0];
-          bar.classList.toggle('is-visible', !e.isIntersecting && e.boundingClientRect.top < 0);
-        }).observe(heroCta);
-      })();
-    </script>
-    <script>
-    function click() {
-      document.getElementById("goToPage").click();
-    }
+        // Clique na tarja fora de um link aciona o botão. Os links da tarja já
+        // levam à oferta; os de política do domínio seguem o próprio destino.
+        document.getElementById("dr-footer").addEventListener("click", function (e) {
+            if (e.target.closest("a[href]")) return;
+            document.getElementById("goToPage").click();
+        });
     </script>
     
     
